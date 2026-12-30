@@ -45,13 +45,6 @@ Current Focus : Salesforce Development
 Goal          : Building scalable applications
 Location      : India
 ```
-
-- 🔭 Improving my Salesforce Development skills.
-- 🌱 Learning Apex, SOQL, Triggers and Lightning Web Components.
-- 💻 Interested in building applications that solve real-world problems.
-- ⚡ Exploring Salesforce automation and CRM solutions.
-- 🎯 Focused on practical learning and continuous improvement.
-
 ---
 
 ## 🛠️ Tech Stack
